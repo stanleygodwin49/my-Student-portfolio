@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Student Portfolio</h2>
+
+            <ul class="nav-link">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="planner.html">Academic Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h1>Contact Us</h1>
+    </section>
+
+    <section class="section">
+        <form id="contactForm">
+            <div class="input-box">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-box">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-box">
+                <label for="phone">Phone</label>
+                <input type="text" id="phone" pattern="[0-9]{11}" title="phone number must contain only digits" placeholder="Enter your phone number.." required>
+            </div>
+
+            <div class="input-box">
+                <label for="message">Message</label>
+                <textarea name="" id="message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+                <p id="error"></p>
+            </div>
+        </form>  
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>
